@@ -4,7 +4,7 @@
     "slug": "smart-lock-app",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "./assets/images/securenovation_logo_2_icon.png",
     "scheme": "smartlockapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
