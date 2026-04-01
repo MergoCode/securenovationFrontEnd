@@ -16,13 +16,14 @@ export default function TabLayout() {
         headerShown: false,
         tabBarButton: HapticTab,
       }}>
-      <Tabs.Screen
-        name="index"
+        <Tabs.Screen
+        name="logs"
         options={{
-          title: 'Головна',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+          title: 'Події',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="list.bullet" color={color} />,
         }}
       />
+      
       <Tabs.Screen
         name="lock"
         options={{
@@ -31,10 +32,10 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="logs"
+        name="index"
         options={{
-          title: 'Історія',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="list.bullet" color={color} />,
+          title: 'Головна',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
         }}
       />
       <Tabs.Screen
@@ -44,6 +45,14 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="person.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="info"
+        options={{
+          title: 'Інформація',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="info.circle" color={color} />,
+        }}
+      />
     </Tabs>
+    
   );
 }
